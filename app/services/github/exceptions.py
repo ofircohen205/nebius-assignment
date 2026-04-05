@@ -1,0 +1,2 @@
+class GitHubFetcherError(Exception):
+    pass

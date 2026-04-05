@@ -1,0 +1,2 @@
+class LLMClientError(Exception):
+    pass
